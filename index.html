@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Subway Surfers Clone</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-shell">
+      <header>
+        <h1>Subway Surfers</h1>
+        <div class="score-board">
+          <span>Score:</span>
+          <strong id="score">0</strong>
+        </div>
+      </header>
+
+      <main class="game-area" id="gameArea">
+        <div class="track"></div>
+        <div class="track"></div>
+
+        <div class="player" id="player"></div>
+
+        <div class="overlay" id="overlay">
+          <div class="overlay-content">
+            <h2>Press Space or Arrow Up to Start</h2>
+            <p>Use ← → to change lanes</p>
+            <button id="startButton">Start Run</button>
+          </div>
+        </div>
+      </main>
+
+      <footer>
+        <p>Collect coins and avoid obstacles.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
